@@ -1,0 +1,55 @@
+{
+  "name": "@a1local/next-adpages",
+  "version": "0.1.0",
+  "description": "Dependency-light Next.js helpers for local-service landing page schema, UTM capture, and metadata QA.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "A1 Local",
+    "url": "https://a1local.com.au/"
+  },
+  "homepage": "https://github.com/a1local/next-adpages#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/a1local/next-adpages.git"
+  },
+  "bugs": {
+    "url": "https://github.com/a1local/next-adpages/issues"
+  },
+  "funding": {
+    "type": "custom",
+    "url": "https://a1local.com.au/extensions/"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "tsc --noEmit -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "nextjs",
+    "local-seo",
+    "landing-pages",
+    "schema-org",
+    "utm"
+  ],
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
